@@ -1,0 +1,6 @@
+{
+  "name": "Baseplate Mobile",
+  "description": "An interactive 3D empty Roblox-style mobile baseplate sandbox with procedural studs, SpawnLocation, blocky avatar physics, and multi-touch mobile controls — no scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
